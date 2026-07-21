@@ -44,7 +44,6 @@ class DLDClient:
     def __init__(self)-> None:
         print("DLD DownLoaDer v1.0")
         self.url = input("请输入目标 DLD 站点> ")
-        # self.url = "192.168.1.15:8008"
 
         parsed = furl.furl(self.url)
         if not parsed.scheme:
